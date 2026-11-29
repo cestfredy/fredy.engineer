@@ -69,7 +69,7 @@
       <h2 class="section-title">now</h2>
       <ul class="now-list">
         <li>Leading Zelynto's engineering: agent design, Microsoft Graph integration, Azure deployment.</li>
-        <li>Reducing a sprawl of hand-written agent tools to a two-tool architecture that generates the query it needs instead of exposing one tool per task.</li>
+        <li>Replacing a sprawl of hand-written agent tools with generated code: when Zelynto has no tool for a question, the model writes a script and we run it in a V8 isolate that starts with zero capabilities.</li>
         <li>Building offline-first AI projects that can be measured honestly, starting with French next-word prediction.</li>
         <li>Thinking about the harness layer: when one engineer can generate thousands of lines a day, reviewing becomes the bottleneck, and that is where the interesting problems moved.</li>
       </ul>
@@ -91,16 +91,21 @@
           <p class="exp-desc">
             I designed the platform's first architecture and now lead its engineering with one
             developer and one QA. Zelynto answers Microsoft 365 administration questions in natural
-            language over the Graph API, using the signed-in admin's delegated token. Recent work:
-            eDiscovery content search across Purview, usage reporting, and collapsing a large tool
-            surface into a generate-then-execute design.
+            language over the Graph API, using the signed-in admin's delegated token.
+            <br><br>
+            The work I am most interested in right now is code execution. Rather than hand-writing a
+            tool per task, we let the model generate a script and run it in a V8 isolate that boots in
+            milliseconds with no network, no filesystem and no globals. It gets exactly one host
+            function, which calls Graph read-only and holds the admin token where the generated code
+            can never read it. Security comes from the environment, not from trusting the output.
+            Also shipped: eDiscovery content search across Purview, and usage reporting.
           </p>
           <div class="tags small">
             <span class="tag">Microsoft Graph</span>
+            <span class="tag">V8 isolates</span>
             <span class="tag">Azure AI Foundry</span>
             <span class="tag">App Service</span>
             <span class="tag">TypeScript</span>
-            <span class="tag">Python</span>
           </div>
         </article>
 
@@ -216,6 +221,7 @@
             <span class="tag">Anthropic API</span>
             <span class="tag">OpenAI API</span>
             <span class="tag">Tool use</span>
+            <span class="tag">Code sandboxing</span>
             <span class="tag">RAG</span>
           </div>
         </div>
@@ -227,6 +233,8 @@
             <span class="tag">Node.js</span>
             <span class="tag">FastAPI</span>
             <span class="tag">PostgreSQL</span>
+            <span class="tag">pgvector</span>
+            <span class="tag">Redis</span>
             <span class="tag">Docker</span>
           </div>
         </div>
