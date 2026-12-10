@@ -319,32 +319,6 @@ body {
   color: var(--border);
 }
 
-/* NOW */
-.now-list {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 9px;
-}
-
-.now-list li {
-  position: relative;
-  padding-left: 16px;
-  font-size: 13.5px;
-  color: #999;
-  line-height: 1.65;
-}
-
-.now-list li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 9px;
-  width: 5px;
-  height: 1px;
-  background: var(--accent);
-}
-
 /* EXPERIENCE */
 .exp-list {
   display: flex;

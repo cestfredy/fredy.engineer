@@ -36,9 +36,6 @@
     <section class="bio">
       <p>
         Started coding at 14 watching my older brother, and never stopped.
-        Today I lead the engineering of <strong>Zelynto</strong>, an AI platform that lets
-        administrators run Microsoft 365 by asking for things in plain language,
-        and I build small measurable AI projects on the side.
         Final-year engineering student in Art &amp; Artificial Intelligence at
         Polytechnique Yaound&eacute;, Cameroon.
       </p>
@@ -64,19 +61,6 @@
 
     <div class="divider"></div>
 
-    <!-- NOW -->
-    <section class="section">
-      <h2 class="section-title">now</h2>
-      <ul class="now-list">
-        <li>Leading Zelynto's engineering: agent design, Microsoft Graph integration, Azure deployment.</li>
-        <li>Replacing a sprawl of hand-written agent tools with generated code: when Zelynto has no tool for a question, the model writes a script and we run it in a V8 isolate that starts with zero capabilities.</li>
-        <li>Building offline-first AI projects that can be measured honestly, starting with French next-word prediction.</li>
-        <li>Thinking about the harness layer: when one engineer can generate thousands of lines a day, reviewing becomes the bottleneck, and that is where the interesting problems moved.</li>
-      </ul>
-    </section>
-
-    <div class="divider"></div>
-
     <!-- EXPERIENCE -->
     <section class="section">
       <h2 class="section-title">experience</h2>
@@ -89,16 +73,14 @@
           </div>
           <p class="exp-org"><a href="https://www.linkedin.com/company/valione-services/" target="_blank">Valione Services</a></p>
           <p class="exp-desc">
-            I designed the platform's first architecture and now lead its engineering with one
-            developer and one QA. Zelynto answers Microsoft 365 administration questions in natural
-            language over the Graph API, using the signed-in admin's delegated token.
-            <br><br>
-            The work I am most interested in right now is code execution. Rather than hand-writing a
-            tool per task, we let the model generate a script and run it in a V8 isolate that boots in
-            milliseconds with no network, no filesystem and no globals. It gets exactly one host
-            function, which calls Graph read-only and holds the admin token where the generated code
-            can never read it. Security comes from the environment, not from trusting the output.
-            Also shipped: eDiscovery content search across Purview, and usage reporting.
+            I designed the first architecture and lead engineering with one developer and one QA.
+            Zelynto answers Microsoft 365 administration questions in plain language over Microsoft
+            Graph, read-only, on the signed-in admin's own permissions.
+          </p>
+          <p class="exp-desc">
+            When no tool fits a question, the model writes a script and we run it in a V8 isolate:
+            no network, no filesystem, one host function that holds the admin token out of the
+            script's reach. Security comes from the environment, not from trusting the output.
           </p>
           <div class="tags small">
             <span class="tag">Microsoft Graph</span>
@@ -116,9 +98,8 @@
           </div>
           <p class="exp-org"><a href="https://www.linkedin.com/company/valione-services/" target="_blank">Valione Services</a></p>
           <p class="exp-desc">
-            Joined to build AI features and stayed. Before Zelynto I built Vintra, a text-to-SQL RAG
-            agent, and document-generation tooling for a French construction group. I also run a
-            transversal prospection-agent track alongside the platform work.
+            Before Zelynto: Vintra, a text-to-SQL RAG agent, and document-generation tooling for a
+            French construction group.
           </p>
           <div class="tags small">
             <span class="tag">RAG</span>
@@ -148,11 +129,9 @@
             </a>
           </div>
           <p class="project-desc">
-            A 4-gram language model with interpolated Kneser-Ney smoothing, trained on 730k French
-            sentences, exported to a compact binary format and read straight from JavaScript. No
-            server, no tracking, no network. Evaluated once on a held-out test split of 35,814
-            sentences, with every figure and every trade-off written up in a journal, including the
-            ones that do not flatter the model.
+            A 4-gram model with interpolated Kneser-Ney smoothing, trained on 730k French sentences,
+            exported to a compact binary and read straight from JavaScript. No server, no network.
+            Evaluated once on a held-out split of 35,814 sentences.
           </p>
           <div class="project-meta">
             <div class="tags small">
@@ -182,9 +161,8 @@
             </a>
           </div>
           <p class="project-desc">
-            Published in the Obsidian community catalogue since 2024 and still maintained. Small
-            scope, real users, and the kind of long-tail bug reports you only get from shipping
-            something people actually install.
+            Exports canvas nodes as images. In the Obsidian community catalogue since 2024,
+            still maintained.
           </p>
           <div class="project-meta">
             <div class="tags small">
@@ -260,13 +238,6 @@
           <p class="plain">
             Contributor to <a href="https://github.com/grammyjs/storages" target="_blank">grammY storages</a>,
             the storage adapters for the Telegram bot framework.
-          </p>
-        </div>
-        <div class="stack-group">
-          <span class="stack-label">community</span>
-          <p class="plain">
-            Member of Art et Humanit&eacute; Num&eacute;rique at Polytechnique Yaound&eacute;,
-            and a regular in the <a href="https://t.me/devs" target="_blank">devs</a> community.
           </p>
         </div>
         <div class="stack-group">
